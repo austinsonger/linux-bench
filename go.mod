@@ -1,6 +1,6 @@
 module github.com/aquasecurity/linux-bench
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/aquasecurity/bench-common v0.4.7-0.20230124111507-fad68eb2cc73
@@ -26,7 +26,7 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/subosito/gotenv v1.4.2 // indirect
 	golang.org/x/sys v0.4.0 // indirect
-	golang.org/x/text v0.6.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	k8s.io/client-go v0.26.1 // indirect
